@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Payments | Application Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header light">
+      <a class="brand" href="/">
+        <span class="brand-mark">AF</span>
+        <span>Application Form</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Apply</a>
+        <a href="/payments.html">Payments</a>
+        <a href="/submissions.html">Submissions</a>
+      </nav>
+    </header>
+
+    <main class="plain-page">
+      <section class="payment-panel">
+        <div>
+          <p class="eyebrow">Payment setup</p>
+          <h1>Payments page ready for provider connection.</h1>
+          <p>
+            This page is intentionally in setup mode until the provider, currency, pricing,
+            business details, and test API keys are confirmed.
+          </p>
+        </div>
+
+        <div class="plan-grid" aria-label="Payment options">
+          <article class="plan-card">
+            <span>Starter</span>
+            <strong>Setup pending</strong>
+            <p>Good for a basic automation audit and first workflow map.</p>
+          </article>
+          <article class="plan-card featured">
+            <span>Implementation</span>
+            <strong>Setup pending</strong>
+            <p>Best for building and launching approved automations.</p>
+          </article>
+          <article class="plan-card">
+            <span>Retainer</span>
+            <strong>Setup pending</strong>
+            <p>Ongoing automation maintenance, reporting, and iteration.</p>
+          </article>
+        </div>
+
+        <form id="paymentInterestForm" class="payment-interest">
+          <label>
+            <span>Company name</span>
+            <input name="companyName" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            <span>Plan</span>
+            <select name="selectedPlan" required>
+              <option value="">Select a plan</option>
+              <option>Starter</option>
+              <option>Implementation</option>
+              <option>Retainer</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Save payment interest</button>
+          <p id="paymentStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

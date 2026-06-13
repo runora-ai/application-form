@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Apply for automation consulting with a practical full-stack application form."
+    />
+    <title>Automation Application Form</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <span class="brand-mark">AF</span>
+        <span>Application Form</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#apply">Apply</a>
+        <a href="/payments.html">Payments</a>
+        <a href="/submissions.html">Submissions</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-image" role="img" aria-label="Team planning automation workflows on a laptop"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Automation intake</p>
+          <h1>Tell us what your company needs automated.</h1>
+          <p>
+            Submit your company details and automation requirements. Your application is stored
+            securely on this server for review.
+          </p>
+          <a class="button primary" href="#apply">Start application</a>
+        </div>
+      </section>
+
+      <section class="form-section" id="apply">
+        <div class="section-heading">
+          <p class="eyebrow">Application</p>
+          <h2>Company automation request</h2>
+          <p>
+            Use clear operational detail: current workflow, tools involved, volume, decision rules,
+            and the outcome you want.
+          </p>
+        </div>
+
+        <form id="applicationForm" class="application-form" novalidate>
+          <label>
+            <span>Company name</span>
+            <input name="companyName" autocomplete="organization" required />
+            <small data-error-for="companyName"></small>
+          </label>
+
+          <label>
+            <span>Contact</span>
+            <input name="contact" autocomplete="name" required />
+            <small data-error-for="contact"></small>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" autocomplete="email" required />
+            <small data-error-for="email"></small>
+          </label>
+
+          <label>
+            <span>Industry / sector</span>
+            <input name="industry" autocomplete="organization-title" required />
+            <small data-error-for="industry"></small>
+          </label>
+
+          <label class="full-span">
+            <span>Automation requirements</span>
+            <textarea
+              name="automationRequirements"
+              rows="7"
+              placeholder="Example: We want to automate lead qualification from website forms into CRM, assign follow-ups, and create weekly reporting."
+              required
+            ></textarea>
+            <small data-error-for="automationRequirements"></small>
+          </label>
+
+          <div class="form-actions full-span">
+            <button class="button primary" type="submit">Submit application</button>
+            <p id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

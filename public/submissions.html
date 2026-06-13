@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submissions | Application Form</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header light">
+      <a class="brand" href="/">
+        <span class="brand-mark">AF</span>
+        <span>Application Form</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Apply</a>
+        <a href="/payments.html">Payments</a>
+        <a href="/submissions.html">Submissions</a>
+      </nav>
+    </header>
+
+    <main class="plain-page">
+      <section class="submissions-panel">
+        <div class="section-heading single">
+          <p class="eyebrow">Stored data</p>
+          <h1>Application submissions</h1>
+          <p>Local review view for records stored by the server.</p>
+        </div>
+        <div id="submissionsList" class="submissions-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

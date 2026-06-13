@@ -1,0 +1,17 @@
+{
+  "name": "application-form",
+  "version": "1.0.0",
+  "description": "Full-stack application form website that stores submissions locally.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "application-form",
+    "full-stack",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT"
+}
